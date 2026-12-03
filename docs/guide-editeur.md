@@ -279,3 +279,12 @@ Il est recommandé de ne pas entreprendre de modifications techniques ou structu
 Document préparé pour l’équipe éditoriale de Seed of Hope Bukavu.
 
 Ce guide est destiné à faciliter la gestion du contenu du site web WordPress et à garantir une publication fiable, cohérente et respectueuse des règles éditoriales de l’organisation.
+
+
+
+<img width="713" height="1540" alt="Screenshot_20261203-224720" src="https://github.com/user-attachments/assets/6aa0eff3-97f9-4b14-85ac-e06fbdb18ee9" />
+<img width="720" height="1509" alt="Screenshot_20261203-225305" src="https://github.com/user-attachments/assets/38fcc1ed-f971-4975-af31-744ceba222c9" />
+<img width="720" height="1540" alt="Screenshot_20261203-225325" src="https://github.com/user-attachments/assets/8402750c-a7b9-4246-b42d-af53ae27f864" />
+<img width="720" height="1531" alt="Screenshot_20261203-230555" src="https://github.com/user-attachments/assets/ed73bc43-a88e-46ec-912b-4463363cd53a" />
+<img width="720" height="1543" alt="Screenshot_20261203-230959" src="https://github.com/user-attachments/assets/eb0db98b-3617-47be-9eb0-5b0e7d6d88b2" />
+
