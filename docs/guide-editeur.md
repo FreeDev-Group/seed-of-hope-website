@@ -17,7 +17,7 @@ Guide pratique pour la gestion et la mise à jour du contenu du site web
 
 Ce guide a pour objectif d’accompagner l’équipe éditoriale de Seed of Hope dans la gestion quotidienne du contenu du site web.
 
-Il présente les principales opérations permettant de se connecter à l’espace d’administration, de mdifier les pages existantes et de remplacer les images présentes sur le site.
+Il présente les principales opérations permettant de se connecter à l’espace d’administration, de modifier les pages existantes et de remplacer les images présentes sur le site.
 
 Les procédures sont expliquées étape par étape et accompagnées de captures d’écran afin de faciliter leur compréhension, même pour les utilisateurs ayant peu d’expérience avec WordPress.
 
@@ -55,9 +55,7 @@ Sur la page de connexion :
 
 Important : Les identifiants de connexion sont personnels et confidentiels. Ils doivent être utilisés uniquement par les personnes autorisées. Le mot de passe ne doit jamais être partagé dans ce guide, dans une capture d’écran ou dans un espace public.
 
-Capture d’écran 1 — Page de connexion WordPress
-
-[Insérer ici la capture d’écran montrant la page de connexion et la saisie des informations, sans afficher le mot de passe.]
+<img width="713" height="1421" alt="01-connexion" src="https://github.com/user-attachments/assets/2dd2aa78-363f-4ae1-8982-0cab41e775e4" />
 
 **2.3. Accéder au tableau de bord**
 
@@ -72,9 +70,7 @@ Le tableau de bord permet notamment de gérer :
 
 La barre d’administration située en haut de l’écran peut également proposer des raccourcis permettant d’accéder directement à la modification de la page consultée.
 
-Capture d’écran 2 — Tableau de bord WordPress
-
-[Insérer ici la capture d’écran du Dashboard après connexion, avec l’option de modification de la page visible dans la barre supérieure.]
+<img width="1366" height="737" alt="02-tableau-de-bord (2)" src="https://github.com/user-attachments/assets/eeacfd49-ba20-4138-8d0f-618d1da889e9" />
 
 ---
 
@@ -104,6 +100,7 @@ Méthode B : Depuis la page affichée sur le site
 2. Si vous êtes connecté et disposez des permissions nécessaires, repérez l’option de modification dans la barre d’administration supérieure.
 3. Cliquez sur Modifier la page ou sur l’option équivalente affichée.
 4. L’éditeur WordPress s’ouvre.
+<img width="1364" height="732" alt="kptt" src="https://github.com/user-attachments/assets/7eefee9f-ac8d-4d47-a5ce-ea24bec39f84" />
 
 **3.2. Repérer le contenu provisoire**
 
@@ -114,6 +111,8 @@ Dans l’éditeur, recherchez le texte contenant la mention :
 Cette mention peut se trouver dans un paragraphe, un titre, une section descriptive ou un autre bloc de contenu.
 
 Elle sert de repère pour identifier les informations qui nécessitent une confirmation.
+
+<img width="1363" height="731" alt="joe" src="https://github.com/user-attachments/assets/96ad7c62-f064-4b88-be74-b068c5e4d35c" />
 
 **3.3. Remplacer le contenu**
 
@@ -138,6 +137,7 @@ Une fois le contenu modifié :
 2. Attendez la confirmation de l’enregistrement.
 3. Ouvrez la page publique dans un nouvel onglet.
 4. Vérifiez que les modifications sont visibles et correctement affichées.
+<img width="1376" height="728" alt="ppppt" src="https://github.com/user-attachments/assets/bd631aee-e1c9-4765-9712-0096c7500b00" />
 
 **Bonnes pratiques**
 
@@ -183,7 +183,7 @@ La nouvelle photo doit être appropriée à la page, de bonne qualité et valid�
 
 Capture d’écran — Remplacement d’une image
 
-[Insérer ici la capture d’écran montrant l’image sélectionnée et l’option de remplacement, si disponible.]
+<img width="720" height="1437" alt="05-televersement-image" src="https://github.com/user-attachments/assets/19ab6004-1465-44c5-bf35-d9271572de61" />
 
 **4.4. Ajouter un texte alternatif (Alt text)**
 
@@ -216,6 +216,7 @@ La description doit correspondre réellement à ce que montre la photo.
 4. Vérifiez que la nouvelle image est bien affichée.
 5. Vérifiez son cadrage, sa taille et son positionnement.
 6. Assurez-vous que le texte alternatif est pertinent.
+<img width="1366" height="732" alt="lyd" src="https://github.com/user-attachments/assets/554c7310-0b00-4937-a6a6-43decb11fe5f" />
 
 Attention : Le remplacement d’une image dans un bloc de page ne signifie pas nécessairement que le fichier original a été supprimé de la médiathèque WordPress.
 
@@ -279,12 +280,4 @@ Il est recommandé de ne pas entreprendre de modifications techniques ou structu
 Document préparé pour l’équipe éditoriale de Seed of Hope Bukavu.
 
 Ce guide est destiné à faciliter la gestion du contenu du site web WordPress et à garantir une publication fiable, cohérente et respectueuse des règles éditoriales de l’organisation.
-
-
-
-<img width="713" height="1540" alt="Screenshot_20261203-224720" src="https://github.com/user-attachments/assets/6aa0eff3-97f9-4b14-85ac-e06fbdb18ee9" />
-<img width="720" height="1509" alt="Screenshot_20261203-225305" src="https://github.com/user-attachments/assets/38fcc1ed-f971-4975-af31-744ceba222c9" />
-<img width="720" height="1540" alt="Screenshot_20261203-225325" src="https://github.com/user-attachments/assets/8402750c-a7b9-4246-b42d-af53ae27f864" />
-<img width="720" height="1531" alt="Screenshot_20261203-230555" src="https://github.com/user-attachments/assets/ed73bc43-a88e-46ec-912b-4463363cd53a" />
-<img width="720" height="1543" alt="Screenshot_20261203-230959" src="https://github.com/user-attachments/assets/eb0db98b-3617-47be-9eb0-5b0e7d6d88b2" />
 
